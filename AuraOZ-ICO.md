@@ -1,1 +1,1 @@
-Working out the details for an Initial Coin Offering in 2018 on a Cryptocurrency with smart contracts. Nothing more to see here yet.
+Working out the details for an Initial Coin Offering in 2018 on a Cryptocurrency with smart contracts and significant global stability. Nothing more to see here yet.
