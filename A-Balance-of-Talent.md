@@ -1,0 +1,1 @@
+Guidelines to identify talented people including balanced diversity for collaboration on projects. Nothing else to see here yet.
