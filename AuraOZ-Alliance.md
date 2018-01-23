@@ -1,0 +1,1 @@
+Strategically developing an Alliance of people, community groups, companies, holiday resorts and service providers around the world to be the first people who will learn how to build AuraOZ as an independent decentralized universal operating system.
